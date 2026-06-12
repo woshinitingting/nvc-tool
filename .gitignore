@@ -1,0 +1,8 @@
+__pycache__/
+output/
+*.mp3
+*.mp4
+*.pyc
+.claude/
+聊天截图.png
+封面.jpg
